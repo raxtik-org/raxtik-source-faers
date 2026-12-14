@@ -1,5 +1,6 @@
 # raxtik-source-faers
 
+[![PyPI version](https://img.shields.io/pypi/v/raxtik-source-faers.svg)](https://pypi.org/project/raxtik-source-faers/)
 [![CI](https://github.com/raxtik-org/raxtik-source-faers/actions/workflows/ci.yml/badge.svg)](https://github.com/raxtik-org/raxtik-source-faers/actions/workflows/ci.yml)
 [![codecov](https://codecov.io/gh/raxtik-org/raxtik-source-faers/branch/main/graph/badge.svg)](https://codecov.io/gh/raxtik-org/raxtik-source-faers)
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL_3.0-blue.svg)](./LICENSE)

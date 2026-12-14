@@ -5,7 +5,7 @@
     "config:recommended",
     ":dependencyDashboard",
     ":semanticCommits",
-    ":combineUpdateAutomations"
+    "helpers:pinGitHubActionDigests"
   ],
   "labels": [
     "dependencies"
@@ -19,7 +19,7 @@
   "rebaseWhen": "auto",
   "packageRules": [
     {
-      "matchPackagePatterns": [
+      "matchPackageNames": [
         "*"
       ],
       "matchUpdateTypes": [
@@ -35,6 +35,7 @@
         "github-actions"
       ],
       "groupName": "github-actions",
+      "groupSlug": "github-actions",
       "pinDigests": true
     },
     {
@@ -42,7 +43,8 @@
       "matchManagers": [
         "pre-commit"
       ],
-      "groupName": "pre-commit hooks"
+      "groupName": "pre-commit hooks",
+      "groupSlug": "pre-commit-hooks"
     },
     {
       "description": "Prevent bumping required Python version automatically",
