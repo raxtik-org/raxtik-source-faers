@@ -8,18 +8,18 @@
 [![codecov](https://codecov.io/gh/raxtik-org/raxtik-source-faers/branch/main/graph/badge.svg)](https://codecov.io/gh/raxtik-org/raxtik-source-faers)
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL_3.0-blue.svg)](./LICENSE)
 
-Official FDA FAERS/AERS data source connector, signature resolver, and canonical extractor for `raxtik-etl`.
+Official FDA FAERS/AERS data source connector, signature resolver, and canonical extractor for [**`raxtik-etl`**](https://github.com/raxtik-org/raxtik-etl) ([PyPI](https://pypi.org/project/raxtik-etl/)).
 
 ---
 
 ## 🏛 Overview
 
-`raxtik-source-faers` is an independent plugin that implements the `SourceAdapter` protocol for `raxtik-etl`. It isolates all FDA-specific archive formats, legacy ASCII quirks, and historical schema evolution from the canonical data platform:
+`raxtik-source-faers` is an independent plugin that implements the `SourceAdapter` protocol for [`raxtik-etl`](https://github.com/raxtik-org/raxtik-etl). It isolates all FDA-specific archive formats, legacy ASCII quirks, and historical schema evolution from the canonical data platform:
 
 - **Fail-closed signature resolution**: Accurately classifies releases into **S1**, **S2**, or **S3** schemas.
 - **Raw ASCII extract staging**: Safely parses `$`-delimited text files, embedded line-breaks, and historical field aliases.
 - **Reference codelists**: Embedded clinical lookup tables for FDA CDER routes, dosage forms, and reporter roles.
-- **Zero-core coupling**: Registers via Python standard entry points without requiring any FAERS-specific logic inside `raxtik-etl`.
+- **Zero-core coupling**: Registers via Python standard entry points without requiring any FAERS-specific logic inside [`raxtik-etl`](https://github.com/raxtik-org/raxtik-etl).
 
 ---
 
@@ -61,13 +61,13 @@ The raw FDA ASCII files (`DEMO`, `DRUG`, `REAC`, `OUTC`, `INDI`, `THER`, `RPSR`)
 
 ## 📦 Installation
 
-Install alongside `raxtik-etl`:
+Install alongside [`raxtik-etl`](https://pypi.org/project/raxtik-etl/):
 
 ```bash
 pip install raxtik-source-faers raxtik-etl
 ```
 
-Once installed, `raxtik-etl` automatically discovers the FAERS connector and provides the specialized `FAERS` dataset client.
+Once installed, [`raxtik-etl`](https://github.com/raxtik-org/raxtik-etl) automatically discovers the FAERS connector and provides the specialized `FAERS` dataset client.
 
 ---
 
